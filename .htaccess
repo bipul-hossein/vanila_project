@@ -1,0 +1,10 @@
+
+
+# Redirect to 404 page
+ErrorDocument 404 http://localhost/mybrand/404
+
+# Can access without .php file
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php
